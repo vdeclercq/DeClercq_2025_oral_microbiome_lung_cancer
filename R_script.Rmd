@@ -492,11 +492,11 @@ library("survival")
 library("survminer")
 
 #create survival objects and curves
-#sruvit() function to general curve for entrie cohort
+#sruvit() function to generate a curve for entrie cohort
 s1 <- survfit(Surv(OS_continuous, OS_censored) ~ 1, data = metadata)
 str(s1)
 
-#kaplan-meier plots with ggsurvit:survit2 functions
+# Kaplan-Meier plots with ggsurvit:survit2 functions
 library(ggsurvfit)
 survfit2(Surv(OS_continuous, OS_censored) ~ 1, data = metadata) |> 
   ggsurvfit(linewidth = 1.5, color = "red") +
@@ -551,7 +551,7 @@ for (i in 21:24){
 }
 
 
-# Generat Forest plots to show Cox HR results
+# Generate forest plots to show Cox HR results
 #install.packages("forestplot")
 library(forestplot)
 
